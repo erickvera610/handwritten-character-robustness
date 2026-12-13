@@ -1,0 +1,29 @@
+{
+ "title": "Scarce labels, corrupted inputs and a shifted test split: a controlled robustness study of classical and neural classifiers for handwritten characters. Code and results",
+ "upload_type": "software",
+ "description": "Code, predicted labels of every evaluation image, per-run results, tables and figures of a controlled study of nearest centroid, logistic regression, k-nearest neighbours, a multilayer perceptron and a small CNN on KMNIST and EMNIST-Balanced under training-set reduction, image corruptions and the shift between the official training and test splits.",
+ "creators": [
+  {
+   "name": "Vera Mercado, Erik Jose",
+   "affiliation": "Luddy School of Informatics, Computing, and Engineering, Indiana University Indianapolis",
+   "orcid": "0000-0002-7725-3546"
+  },
+  {
+   "name": "Vera, Johann",
+   "affiliation": "Witchger School of Engineering, Marian University",
+   "orcid": "0000-0001-9594-5960"
+  }
+ ],
+ "keywords": [
+  "character recognition",
+  "robustness",
+  "corruptions",
+  "k-nearest neighbours",
+  "KMNIST",
+  "EMNIST"
+ ],
+ "license": "mit",
+ "access_right": "open",
+ "notes": "Code under the MIT licence; results and predicted labels under CC BY 4.0. The images are not redistributed.",
+ "version": "1.0.0"
+}

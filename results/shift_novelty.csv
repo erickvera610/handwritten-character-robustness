@@ -1,0 +1,23 @@
+dataset,reference,n_ref_per_class,query,threshold_from,share_far,median_distance,median_distance_threshold_set,fold
+kmnist,training set (full),5400,official test split,in-distribution test set,0.1005,6.835863828659058,6.570857524871826,-1
+kmnist,official test split (four folds),800,in-distribution test set,held-out fold of the official test split,0.082,7.570651531219482,7.227989673614502,0
+kmnist,training set (sample),800,official test split (one fold),in-distribution test set,0.082,7.570366621017456,7.261316776275635,0
+kmnist,official test split (four folds),800,in-distribution test set,held-out fold of the official test split,0.0673333333333333,7.572057962417602,7.299633502960205,1
+kmnist,training set (sample),800,official test split (one fold),in-distribution test set,0.1045,7.649658203125,7.249832391738892,1
+kmnist,official test split (four folds),800,in-distribution test set,held-out fold of the official test split,0.078,7.568284511566162,7.263071537017822,2
+kmnist,training set (sample),800,official test split (one fold),in-distribution test set,0.101,7.579258918762207,7.307036399841309,2
+kmnist,official test split (four folds),800,in-distribution test set,held-out fold of the official test split,0.0793333333333333,7.569022655487059,7.230243444442749,3
+kmnist,training set (sample),800,official test split (one fold),in-distribution test set,0.0915,7.575510740280151,7.260962009429932,3
+kmnist,official test split (four folds),800,in-distribution test set,held-out fold of the official test split,0.0743333333333333,7.585464239120483,7.317286968231201,4
+kmnist,training set (sample),800,official test split (one fold),in-distribution test set,0.1005,7.686300277709961,7.260383605957031,4
+emnist,training set (full),1200,official test split,in-distribution test set,0.06021276595744681,5.105792760848999,5.068979978561401,-1
+emnist,official test split (four folds),320,in-distribution test set,held-out fold of the official test split,0.06191489361702128,5.64311408996582,5.69061017036438,0
+emnist,training set (sample),320,official test split (one fold),in-distribution test set,0.05877659574468085,5.680394411087036,5.644824028015137,0
+emnist,official test split (four folds),320,in-distribution test set,held-out fold of the official test split,0.0625531914893617,5.634046316146851,5.6917431354522705,1
+emnist,training set (sample),320,official test split (one fold),in-distribution test set,0.052393617021276595,5.665472507476807,5.619006395339966,1
+emnist,official test split (four folds),320,in-distribution test set,held-out fold of the official test split,0.05446808510638298,5.634055852890015,5.659316778182983,2
+emnist,training set (sample),320,official test split (one fold),in-distribution test set,0.06063829787234042,5.6759703159332275,5.626385688781738,2
+emnist,official test split (four folds),320,in-distribution test set,held-out fold of the official test split,0.0625531914893617,5.646459102630615,5.63598370552063,3
+emnist,training set (sample),320,official test split (one fold),in-distribution test set,0.05797872340425532,5.637704610824585,5.649858236312866,3
+emnist,official test split (four folds),320,in-distribution test set,held-out fold of the official test split,0.05978723404255319,5.63457989692688,5.6014628410339355,4
+emnist,training set (sample),320,official test split (one fold),in-distribution test set,0.059308510638297875,5.619179010391235,5.631440162658691,4

@@ -1,0 +1,37 @@
+{
+ "tanganke/kmnist/kmnist/train-00000-of-00001.parquet": {
+  "sha256": "e9eb80e7baa826bbe4bdc3f34302bd7a3ec4c9ef115f5b19472438b93f440842",
+  "bytes": 26277686,
+  "revision": "6b345bef535b98131f1d945d552906452d19b2f9"
+ },
+ "tanganke/kmnist/kmnist/test-00000-of-00001.parquet": {
+  "sha256": "6a0b2095400a7816350bb46b79425d822f37c0f16bad93cc7fefcfe793a8d472",
+  "bytes": 4396347,
+  "revision": "6b345bef535b98131f1d945d552906452d19b2f9"
+ },
+ "Royc30ne/emnist-balanced/emnist-balanced-mapping.txt": {
+  "sha256": "956dc507bf69e9f31f4e3e876d22ec66124aa229b5d0bd65ab8956a8044d3ede",
+  "bytes": 328,
+  "revision": "e6fd3608dc5d46960a89a423472f67c9c0f9ec31"
+ },
+ "Royc30ne/emnist-balanced/emnist-balanced-train-images-idx3-ubyte.gz": {
+  "sha256": "74295e75e4e9fa2c102147460ee7eb763653d5132d883a84fb88932bfb8d2db4",
+  "bytes": 28207740,
+  "revision": "e6fd3608dc5d46960a89a423472f67c9c0f9ec31"
+ },
+ "Royc30ne/emnist-balanced/emnist-balanced-train-labels-idx1-ubyte.gz": {
+  "sha256": "b46d41e5156a0a8aaaa4d18979fdd1588850fa8571018acffd5d93b325a7d6ed",
+  "bytes": 80618,
+  "revision": "e6fd3608dc5d46960a89a423472f67c9c0f9ec31"
+ },
+ "Royc30ne/emnist-balanced/emnist-balanced-test-images-idx3-ubyte.gz": {
+  "sha256": "117fc12b015e37ea98bfb2cbba3f77c3782c056cdbd219b87abfc8661d7135db",
+  "bytes": 4714707,
+  "revision": "e6fd3608dc5d46960a89a423472f67c9c0f9ec31"
+ },
+ "Royc30ne/emnist-balanced/emnist-balanced-test-labels-idx1-ubyte.gz": {
+  "sha256": "a67cac948379b67270b9a4d0a01c8ec661598accf2f2b1964340b7c83cb175cd",
+  "bytes": 13504,
+  "revision": "e6fd3608dc5d46960a89a423472f67c9c0f9ec31"
+ }
+}

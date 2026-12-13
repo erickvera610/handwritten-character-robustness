@@ -1,0 +1,31 @@
+{
+ "kmnist": {
+  "train_images": 60000,
+  "test_images": 10000,
+  "train_per_class": [
+   6000
+  ],
+  "test_per_class": [
+   1000
+  ],
+  "knn4_distance_weighted_test_accuracy": 92.10000000000001,
+  "repository_script_reports": 92.1,
+  "pixel_range": [
+   0,
+   255
+  ]
+ },
+ "emnist": {
+  "train_images": 112800,
+  "test_images": 18800,
+  "train_per_class": [
+   2400
+  ],
+  "test_per_class": [
+   400
+  ],
+  "classes": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabdefghnqrt",
+  "least_squares_linear_test_accuracy": 52.55319148936171,
+  "cohen_2017_linear_classifier": 50.93
+ }
+}
