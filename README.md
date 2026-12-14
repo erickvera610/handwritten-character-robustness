@@ -1,5 +1,7 @@
 # Classical and neural classifiers on handwritten characters under scarce labels, corruptions and a shifted test split: code and results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169740.svg)](https://doi.org/10.5281/zenodo.25169740)
+
 This package holds the code, the predicted labels of every evaluation image, the result files, tables and figures for the article "Scarce labels, corrupted inputs and a shifted test split: a controlled robustness study of classical and neural classifiers for handwritten characters". The authors are Erik Jose Vera Mercado and Johann Vera. The article is under peer review; its text is not part of this release.
 
 ## Contents
@@ -100,3 +102,23 @@ Steps 8, 9, 11 and 13 run from the package alone, without the images. The script
 * Result files and predicted labels: CC BY 4.0.
 * The labels in `predictions/labels.npz` are taken from the datasets. Those of KMNIST are under CC BY-SA 4.0.
 * The images are not redistributed.
+
+## How to cite
+
+Please cite the version archived on Zenodo:
+
+> Vera Mercado, E. J., & Vera, J. (2026). *Scarce labels, corrupted inputs and a shifted test split: a controlled robustness study of classical and neural classifiers for handwritten characters. Code and results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25169740
+
+```bibtex
+@software{vera_mercado_2026_25169740,
+  author    = {Vera Mercado, Erik Jose and Vera, Johann},
+  title     = {{Scarce labels, corrupted inputs and a shifted test split: a controlled robustness study of classical and neural classifiers for handwritten characters. Code and results}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25169740},
+  url       = {https://doi.org/10.5281/zenodo.25169740}
+}
+```
+
+The DOI [10.5281/zenodo.25169739](https://doi.org/10.5281/zenodo.25169739) refers to all versions and always resolves to the latest one. `CITATION.cff` holds the same information for the "Cite this repository" button of GitHub.
